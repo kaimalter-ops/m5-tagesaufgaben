@@ -1,0 +1,61 @@
+bestell_id;datum;kunde_name;ort;plz;produkt;menge;preis_eur
+2001;01.03.2026;Max Weiß;Fürth;90762;Headset;3;59,90
+2002;01.03.2026;Emma Lorenz;Münster;48143;Headset;4;59,90
+2003;02.03.2026;Anna Bauer;Würzburg;97070;Tastatur;4;39,90
+2004;02.03.2026;Jonas Kühn;Düsseldorf;40213;Maus;3;19,90
+2005;02.03.2026;Ben Richter;Köln;50667;Headset;4;59,90
+2006;04.03.2026;Ben Richter;Münster;48143;Monitor 24 Zoll;1;149,00
+2007;04.03.2026;Paul Lehmann;München;80331;Laptopständer;1;24,95
+2008;05.03.2026;Leon Hartmann;Münster;48143;USB-C-Kabel 2m;1;9,95
+2009;06.03.2026;Clara Böhm;Hamburg;20095;Headset;3;59,90
+2010;06.03.2026;Lena Krüger;Lübeck;23552;Dockingstation;4;129,00
+2011;07.03.2026;Ömer Yilmaz;München;80331;Monitor 24 Zoll;2;149,00
+2012;07.03.2026;Clara Böhm;Halle (Saale);06108;USB-C-Kabel 2m;1;9,95
+2013;09.03.2026;Max Weiß;Düsseldorf;40213;Laptopständer;2;24,95
+2014;09.03.2026;David Hüber;Berlin;10115;USB-C-Kabel 2m;2;9,95
+2015;09.03.2026;Nina Vogel;Berlin;10115;Tastatur;3;39,90
+2016;09.03.2026;Mia Sommer;Fürth;90762;Maus;2;19,90
+2017;09.03.2026;Marie Schröder;Leipzig;04109;Dockingstation;4;129,00
+2018;09.03.2026;Laura Fuchs;Würzburg;97070;USB-C-Kabel 2m;3;9,95
+2019;12.03.2026;Sophie Groß;Leipzig;04109;Maus;4;19,90
+2020;12.03.2026;Clara Böhm;Leipzig;04109;Monitor 24 Zoll;3;149,00
+2021;13.03.2026;Paul Lehmann;Hamburg;20095;USB-C-Kabel 2m;2;9,95
+2022;14.03.2026;Aylin Öztürk;Köln;50667;Headset;1;59,90
+2023;15.03.2026;Anna Bauer;Düsseldorf;40213;Monitor 24 Zoll;3;149,00
+2024;15.03.2026;Paul Lehmann;Halle (Saale);06108;USB-C-Kabel 2m;4;9,95
+2025;15.03.2026;Jonas Kühn;Düsseldorf;40213;Webcam HD;4;49,50
+2026;15.03.2026;Sophie Groß;Dresden;01067;Maus;4;19,90
+2027;16.03.2026;Jonas Kühn;Münster;48143;Tastatur;3;39,90
+2028;16.03.2026;Anna Bauer;Berlin;10115;Dockingstation;2;129,00
+2029;16.03.2026;Aylin Öztürk;Halle (Saale);06108;Dockingstation;3;129,00
+2030;16.03.2026;Jörg Schäfer;Würzburg;97070;USB-C-Kabel 2m;4;9,95
+2031;18.03.2026;Jonas Kühn;Halle (Saale);06108;Laptopständer;4;24,95
+2032;18.03.2026;Marie Schröder;Fürth;90762;Headset;1;59,90
+2033;18.03.2026;Leon Hartmann;München;80331;Laptopständer;4;24,95
+2034;19.03.2026;Laura Fuchs;Lübeck;23552;USB-C-Kabel 2m;4;9,95
+2035;19.03.2026;Lena Krüger;Würzburg;97070;Monitor 24 Zoll;4;149,00
+2036;19.03.2026;Aylin Öztürk;München;80331;Laptopständer;3;24,95
+2037;19.03.2026;Ben Richter;Köln;50667;Laptopständer;1;24,95
+2038;21.03.2026;Marie Schröder;Münster;48143;Laptopständer;2;24,95
+2039;22.03.2026;Nina Vogel;Dresden;01067;Maus;2;19,90
+2040;22.03.2026;Leon Hartmann;Leipzig;04109;Dockingstation;1;129,00
+2041;22.03.2026;Ömer Yilmaz;Halle (Saale);06108;Laptopständer;3;24,95
+2042;24.03.2026;Lena Krüger;Köln;50667;Tastatur;2;39,90
+2043;24.03.2026;Timo Jäger;Lübeck;23552;Headset;4;59,90
+2044;24.03.2026;Emma Lorenz;Lübeck;23552;USB-C-Kabel 2m;2;9,95
+2045;24.03.2026;Aylin Öztürk;Düsseldorf;40213;Tastatur;4;39,90
+2046;25.03.2026;Jörg Schäfer;Berlin;10115;Dockingstation;1;129,00
+2047;27.03.2026;Clara Böhm;Leipzig;04109;Dockingstation;3;129,00
+2048;27.03.2026;Sophie Groß;Berlin;10115;Headset;1;59,90
+2049;27.03.2026;Clara Böhm;Berlin;10115;Tastatur;1;39,90
+2050;27.03.2026;Timo Jäger;Hamburg;20095;USB-C-Kabel 2m;1;9,95
+2051;28.03.2026;Ben Richter;Halle (Saale);06108;Laptopständer;2;24,95
+2052;28.03.2026;Sophie Groß;Dresden;01067;USB-C-Kabel 2m;4;9,95
+2053;28.03.2026;Leon Hartmann;Berlin;10115;Laptopständer;3;24,95
+2054;29.03.2026;Jörg Schäfer;Fürth;90762;Monitor 24 Zoll;3;149,00
+2055;30.03.2026;Sophie Groß;Fürth;90762;Webcam HD;2;49,50
+2056;30.03.2026;Anna Bauer;Fürth;90762;Headset;3;59,90
+2057;30.03.2026;Marie Schröder;Halle (Saale);06108;Dockingstation;4;129,00
+2058;30.03.2026;Timo Jäger;Münster;48143;USB-C-Kabel 2m;4;9,95
+2059;31.03.2026;David Hüber;Berlin;10115;Dockingstation;3;129,00
+2060;31.03.2026;Marie Schröder;Fürth;90762;USB-C-Kabel 2m;3;9,95
