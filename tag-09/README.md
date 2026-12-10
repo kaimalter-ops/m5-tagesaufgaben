@@ -1,0 +1,4 @@
+Tag 9: Bereinigung des April-Exports
+Start: python clean_bestellungen.py
+Lauf 1: eb1adcc4d9aac378754fc7da1a8cf2e483c153c7629ac704803564a2ff5ac4fe
+Lauf 2: eb1adcc4d9aac378754fc7da1a8cf2e483c153c7629ac704803564a2ff5ac4fe

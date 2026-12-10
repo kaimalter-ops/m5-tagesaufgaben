@@ -1,0 +1,81 @@
+bestell_id,datum,kunde_email,land,produkt,menge,preis_eur,rabatt_pct
+3060,2026-04-05,elif.schwarz@example.org,de,Headset,2,9.95,10
+3034,07.04.2026,umut.becker@example.org,DE,USB-C-Kabel,3,19.90,10
+3058,2026-04-02,lukas.schmidt@example.net,DE,Dockingstation,3,"129,00",0
+3015,2026-04-23,ben.neumann@example.org,DE,Tastatur,4,39.90,15
+3039,2026-04-26,,DE,Maus,2,14.90,0
+3010,2026-04-21,nils.krueger@example.org,Österreich,Headset,3,"14,90",10
+3025,2026-04-06,yara.hoffmann@example.org,Österreich,Maus,1,89.00,0
+3013,2026-04-16,olga.wolf@example.net,DE,Dockingstation,3,"9,95",0
+3038,02.04.2026,rosa.wagner@example.org,DE,Dockingstation,3,9.95,5%
+2983,2026-03-31,hassan.klein@example.org,DE,Maus,4,"149,00",0
+3035,2026-04-03,rosa.schwarz@example.org,DE,USB-C-Kabel,4,89.00,0
+3011,2026-04-07,wim.koch@example.com,de,Maus,1,39.90,0
+3051,2026-04-21,samir.weber@example.net,Österreich,Dockingstation,2,19.90,0
+3028,20.04.2026,paul.klein@example.com,DE,Tastatur,3,39.90,15%
+3047,2026-04-03,,Deutschland,Maus,3,39.90,0
+3061,23.04.2026,greta.hoffmann@example.com,Österreich,Tastatur,4,19.90,0%
+3016,23.04.2026,vera.wagner@example.net,DE,Monitor 24 Zoll,3,89.00,0
+3020,2026-04-04,,DE,USB-C-Kabel,4,89.00,10
+3018,2026-04-24,nils.neumann@example.org,Deutschland,USB-C-Kabel,2,"39,90",0
+3025,2026-04-06,yara.hoffmann@example.org,Österreich,Maus,1,89.00,0
+3067,2026-04-13,rosa.hartmann@example.org,AT,Monitor 24 Zoll,4,"14,90",0
+3041,2026-04-09,zoe.zimmermann@example.net,de,Headset,1,"129,00",15
+3022,2026-04-14,jonas.krueger@example.com,Deutschland,Monitor 24 Zoll,1,59.90,0
+3019,2026-04-16,clara.werner@example.net,DE,Headset,2,"19,90",0
+3049,2026-04-14,samir.neumann@example.net,Deutschland,Headset,4,59.90,15
+3024,2026-04-12,paul.becker@example.com,AT,Monitor 24 Zoll,1,"89,00",0
+3030,2026-04-25,david.becker@example.com,Österreich,Maus,2,"9,95",0
+3031,17.04.2026,lukas.lange@example.net,Österreich,USB-C-Kabel,3,14.90,0
+3052,2026-04-24,anna.schwarz@example.com,DE,Headset,1,9.95,5
+3069,28.04.2026,elif.richter@example.org,DE,Webcam,3,59.90,5
+3043,05.04.2026,tina.hoffmann@example.com,Österreich,Headset,1,19.90,0%
+3008,2026-04-26,ben.krueger@example.org,AT,Dockingstation,2,"59,90",0
+3059,2026-04-17,olga.meyer@example.net,DE,Headset,2,9.95,15
+3064,23.04.2026,katja.braun@example.org,Österreich,Monitor 24 Zoll,4,39.90,10
+3026,2026-04-28,anna.wagner@example.com,AT,Dockingstation,1,9.95,5
+3027,2026-04-24,mira.richter@example.com,DE,Dockingstation,4,"129,00",10
+3029,13.04.2026,david.zimmermann@example.com,Deutschland,USB-C-Kabel,3,129.00,0
+3014,2026-04-30,ben.krause@example.org,de,Dockingstation,4,"129,00",15
+3050,2026-04-27,jonas.weber@example.com,de,Dockingstation,1,"59,90",0
+2971,2026-03-29,olga.werner@example.net,Österreich,USB-C-Kabel,4,39.90,0
+3057,15.04.2026,katja.wolf@example.org,de,Dockingstation,2,39.90,0
+3068,2026-04-10,samir.krause@example.net,Österreich,Headset,2,59.90,0
+3001,2026-04-01,wim.krause@example.com,de,Headset,1,"14,90",0
+3033,2026-04-14,felix.krueger@example.net,DE,USB-C-Kabel,4,"14,90",15
+3070,2026-04-12,greta.braun@example.com,Österreich,Maus,2,39.90,15
+3048,2026-04-30,tina.werner@example.com,DE,Tastatur,2,19.90,10
+3044,2026-04-23,wim.neumann@example.com,DE,Headset,2,149.00,0
+3002,2026-04-30,ida.richter@example.net,de,Tastatur,1,"39,90",10
+3036,2026-04-17,paul.lange@example.com,de,Dockingstation,1,14.90,15
+3071,2026-04-03,mira.wagner@example.com,DE,Maus,1,129.00,0
+3007,13.04.2026,clara.braun@example.net,DE,Headset,4,129.00,15%
+3032,2026-04-14,yara.werner@example.org,DE,Tastatur,1,39.90,0
+3062,2026-04-21,anna.richter@example.com,Österreich,Headset,4,39.90,10
+3004,2026-04-24,zoe.becker@example.net,de,Headset,1,14.90,5
+3051,2026-04-21,samir.weber@example.net,Österreich,Dockingstation,2,19.90,0
+3022,2026-04-14,jonas.krueger@example.com,Deutschland,Monitor 24 Zoll,1,59.90,0
+3054,06.04.2026,clara.hoffmann@example.net,Österreich,Headset,4,149.00,10%
+3003,2026-04-03,,AT,Dockingstation,4,89.00,0
+3063,2026-04-28,ida.hartmann@example.net,DE,USB-C-Kabel,2,89.00,0
+3017,22.04.2026,ida.vogel@example.net,Deutschland,USB-C-Kabel,2,89.00,0%
+3004,2026-04-24,zoe.becker@example.net,de,Headset,1,14.90,5
+3056,2026-04-15,mira.hartmann@example.com,DE,USB-C-Kabel,4,39.90,5
+3053,2026-04-23,felix.koch@example.net,Österreich,USB-C-Kabel,2,14.90,15
+3009,2026-04-03,zoe.schmidt@example.net,DE,Webcam,2,59.90,10
+2958,28.03.2026,jonas.koch@example.com,DE,Headset,2,9.95,5
+3042,2026-04-19,nils.weber@example.org,AT,Headset,2,"14,90",0
+3005,20.04.2026,vera.vogel@example.net,DE,Monitor 24 Zoll,4,89.00,0%
+3046,2026-04-11,tina.wolf@example.com,Österreich,Tastatur,3,"59,90",0
+3032,2026-04-14,yara.werner@example.org,DE,Tastatur,1,39.90,0
+3037,2026-04-27,hassan.zimmermann@example.org,de,Headset,2,89.00,0
+3006,2026-04-14,vera.schwarz@example.net,DE,Maus,2,"19,90",0
+3040,2026-04-25,umut.zimmermann@example.org,AT,USB-C-Kabel,2,59.90,0
+3049,2026-04-14,samir.neumann@example.net,Deutschland,Headset,4,59.90,15
+3012,2026-04-03,greta.meyer@example.com,DE,USB-C-Kabel,3,129.00,0
+3055,2026-04-11,lukas.klein@example.net,DE,Tastatur,2,39.90,10
+3021,2026-04-26,elif.vogel@example.org,DE,USB-C-Kabel,2,14.90,15
+3065,2026-04-11,umut.lange@example.org,DE,Dockingstation,2,"39,90",10
+3023,2026-04-16,felix.krause@example.net,AT,Webcam,2,"9,95",10
+3066,30.04.2026,katja.meyer@example.org,AT,Tastatur,3,149.00,0%
+3045,2026-04-22,anna.vogel@example.com,DE,Tastatur,3,"149,00",0
