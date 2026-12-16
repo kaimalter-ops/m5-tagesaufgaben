@@ -1,0 +1,22 @@
+{
+  "quelle": "http://127.0.0.1:8712/v1/bestellungen",
+  "abgerufen_am": "2026-12-16T17:42:56",
+  "seiten": 5,
+  "anfragen": 6,
+  "antworten_429": 1,
+  "eingesammelt": 112,
+  "transport_dubletten": 1,
+  "dubletten_bestell_ids": [
+    4050
+  ],
+  "zeilen_artefakt": 111,
+  "gesamt_laut_meta": 111,
+  "vollstaendig": true,
+  "fehlende_email": 4,
+  "fehlende_email_bestell_ids": [
+    4017,
+    4046,
+    4078,
+    4103
+  ]
+}
