@@ -1,0 +1,3 @@
+Lauf 1: 4 neue Dateien, 104 Zeilen verarbeitet, Tabelle: 52 Bestellungen
+Lauf 2: 0 neue Dateien, 0 Zeilen verarbeitet, Tabelle: 52 Bestellungen
+Lauf 3: 1 neue Dateien, 6 Zeilen verarbeitet, Tabelle: 54 Bestellungen
